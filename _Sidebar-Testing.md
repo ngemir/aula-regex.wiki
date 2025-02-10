@@ -1,0 +1,1 @@
+How sidebar works in github
